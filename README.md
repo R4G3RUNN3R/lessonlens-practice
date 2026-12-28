@@ -2,12 +2,21 @@
 
 An original dependency-free, AI-assisted educational project made for the Boot.dev personal-project benchmark. A small command-line application records observations and independent reviews instead of overwriting historical errors. Synthetic examples only. This is not a Voidsmith production project, a secure shared database, or proof of independent human coding mastery.
 
-## Run
+## Motivation
+
+LessonLens explores how an audit trail can preserve both an initial observation and a later independent review, without overwriting earlier evidence. It is an educational prototype using synthetic examples.
+
+## Quick Start
 
 Clone this repository and run Python 3.10+:
 
+    git clone https://github.com/R4G3RUNN3R/lessonlens-practice.git
+    cd lessonlens-practice
+
     python3 -m unittest -v
     python3 lessonlens.py --help
+
+## Usage
 
 Create a local ledger and record a synthetic observation:
 
@@ -31,3 +40,7 @@ Use a real evidence SHA-256 only if you have the evidence and approval to record
 - Hash-chained canonical JSON records make unsophisticated data edits detectable. Database triggers reject accidental updates/deletes.
 - Save the final event hash separately and use verify --expected-head HASH to detect tail truncation. A person with full write access can rewrite the database, chain and triggers; cryptographic signatures, verified identity, external checkpoints, least-privilege authorization and backups would be necessary for real governance.
 - Local single-user educational tool, no networking or credentials; never use it for customer data, secrets, production operations or claims of actual independence.
+
+## Contributing
+
+For a proposed change, use synthetic fixtures, add a regression test, run `python3 -m unittest -v`, and explain the behavior and evidence in the change description. Do not include credentials, personal data, customer information or production records. Keep the AI-assisted educational provenance and non-production scope explicit.
